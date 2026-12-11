@@ -975,10 +975,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/montserrat@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/montserrat@npm:5.3.0"
-  checksum: 10c0/f461292db7999cd35e3befb9e83f20f93b76c224b7130873c40777c5454f89d65d126973be827dc55e50f06144ef5ea166cbd39a1269d209b795a8fa1778c041
+"@fontsource-variable/montserrat@npm:^5.3.1":
+  version: 5.3.1
+  resolution: "@fontsource-variable/montserrat@npm:5.3.1"
+  checksum: 10c0/f6bff910aec12c1bd4f1de4503679ea1d642447f8ff06ee8b3e9c6e498950fcae9bac1b3cb134deeee369294aecd60457c33e931e7f3bd8ff219c3c4d9e7689e
   languageName: node
   linkType: hard
 
@@ -3660,7 +3660,7 @@ __metadata:
     "@astrojs/react": "npm:^4.4.2"
     "@astrojs/sitemap": "npm:^3.7.4"
     "@astrojs/ts-plugin": "npm:^1.10.12"
-    "@fontsource-variable/montserrat": "npm:^5.3.0"
+    "@fontsource-variable/montserrat": "npm:^5.3.1"
     "@tailwindcss/vite": "npm:^4.3.3"
     "@types/js-cookie": "npm:^3.0.6"
     "@types/react": "npm:^19.3.0"
